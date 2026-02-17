@@ -1,0 +1,68 @@
+body {
+    background-color: #dedede;
+}
+
+h1 {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 32px;
+}
+
+a {
+    color: #000;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+}
+
+p {
+   font-size: 25px;
+   font-family: Arial, sans-serif;
+   text-align: center;
+}
+
+img {
+  width: 100%;
+}
+
+div img {
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: auto;
+}
+
+/* Mobile view - 1 column (default from starter) */
+.container div {
+  width: 100%;
+  margin: 5px;
+  padding: 2px;
+}
+
+/* =========================
+   Tablet View (>= 772px)
+   ========================= */
+@media screen and (min-width: 772px) {
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+
+  .container div {
+    width: 45%;
+  }
+
+  .container img {
+    max-height: 30vh;
+    width: auto !important;
+  }
+}
+
+/* =========================
+   Large Screen View (>= 998px)
+   ========================= */
+@media screen and (min-width: 998px) {
+  .container div {
+    width: 30%;
+  }
+}
